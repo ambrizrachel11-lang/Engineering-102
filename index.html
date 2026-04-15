@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rachel Ambriz | Resume</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0f766e;
+      --accent-soft: #dff5f2;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #eef4f8 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 1080px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+
+    .resume {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 24px;
+    }
+
+    .hero {
+      padding: 32px 28px 24px;
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: white;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+
+    .hero .subtitle {
+      margin: 0;
+      font-size: 1rem;
+      opacity: 0.92;
+    }
+
+    .sidebar-content,
+    .main-content {
+      padding: 26px 28px;
+    }
+
+    .contact a {
+      color: inherit;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-item {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    .label {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .section + .section {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 1.15rem;
+    }
+
+    .summary {
+      font-size: 1rem;
+      color: #f8fafc;
+      margin-top: 18px;
+    }
+
+    .skill-group {
+      margin-bottom: 14px;
+    }
+
+    .skill-group strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.96rem;
+    }
+
+    .entry + .entry {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .entry h3 {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .entry .meta {
+      margin: 4px 0 10px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 10px 0 0 18px;
+      padding: 0;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .coursework,
+    .project-list {
+      margin: 0;
+      color: var(--text);
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 860px) {
+      .resume {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="resume">
+      <aside class="sidebar card">
+        <div class="hero">
+          <h1>Rachel Ambriz</h1>
+          <p class="subtitle">Civil Engineering Student</p>
+          <p class="summary">
+            Civil Engineering student at California State University, Long Beach seeking a summer internship with the Port of Los Angeles to contribute strong analytical, communication, and community-focused skills while gaining hands-on experience in infrastructure, environmental sustainability, and public works.
+          </p>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="section">
+            <span class="label">Contact</span>
+            <p class="contact-item"><strong>Email:</strong> <a href="mailto:ambrizrachel11@gmail.com">ambrizrachel11@gmail.com</a></p>
+            <p class="contact-item"><strong>Location:</strong> Long Beach, CA</p>
+          </div>
+
+          <div class="section">
+            <span class="label">Skills</span>
+            <div class="skill-group">
+              <strong>Technical</strong>
+              <div>Basic Python programming, Microsoft Word and PowerPoint, Google Docs and Slides, research and data organization</div>
+            </div>
+            <div class="skill-group">
+              <strong>Language</strong>
+              <div>Fluent in Spanish (read, write, and speak)</div>
+            </div>
+            <div class="skill-group">
+              <strong>Professional</strong>
+              <div>Attention to detail, teamwork and collaboration, public speaking, problem-solving, time management</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="card">
+        <div class="main-content">
+          <section class="section" style="margin-top:0; padding-top:0; border-top:none;">
+            <span class="label">Education</span>
+            <div class="entry">
+              <h3>California State University, Long Beach</h3>
+              <div class="meta">Long Beach, CA · Bachelor of Science in Civil Engineering (In Progress)</div>
+              <p class="coursework"><strong>Relevant Coursework:</strong> Calculus</p>
+            </div>
+          </section>
+
+          <section class="section">
+            <span class="label">Experience</span>
+            <div class="entry">
+              <h3>County Election Clerk</h3>
+              <ul>
+                <li>Assisted with voter check-in and ballot distribution in a high-volume environment.</li>
+                <li>Maintained accuracy and confidentiality of sensitive information.</li>
+                <li>Provided clear guidance and support to diverse members of the public.</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <h3>Environmental Advocacy Volunteer</h3>
+              <ul>
+                <li>Delivered community presentations on environmental impacts of local refineries.</li>
+                <li>Communicated complex environmental issues in an accessible way.</li>
+                <li>Promoted awareness of environmental and public health concerns.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="section">
+            <span class="label">Projects & Coursework</span>
+            <div class="entry">
+              <h3>Business Pitch Projects</h3>
+              <ul class="project-list">
+                <li>Developed and presented project ideas in a team setting.</li>
+                <li>Created structured presentations and pitched to evaluators.</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <h3>Trade Fair Participation</h3>
+              <ul class="project-list">
+                <li>Presented concepts in a professional setting.</li>
+                <li>Engaged with peers and evaluators, strengthening communication skills.</li>
+              </ul>
+            </div>
+          </section>
+
+          <p class="footer-note">Designed as a clean, responsive web resume based on the uploaded PDF content.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
